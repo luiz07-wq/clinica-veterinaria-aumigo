@@ -4,6 +4,7 @@ import {
   Check,
   Clock3,
   Heart,
+  Instagram,
   HeartHandshake,
   Mail,
   MapPin,
